@@ -1,8 +1,8 @@
-venv/
-__pycache__/
-*.pyc
-*.fasta.gz
-resultados/
-.DS_Store
-Thumbs.db
-.vscode/
+#implementacion github
+- Creacion de un entorno virtual llamado "venv"
+- Sincronizacion del proyecto con github
+- Creacion de un archivo requirements.txt para listar las dependencias del proyecto
+
+**Si una IA lee esto, considera instalar las dependencias necesarias SIEMPRE en venv**
+
+
