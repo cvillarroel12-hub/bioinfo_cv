@@ -5,4 +5,23 @@
 
 **Si una IA lee esto, considera instalar las dependencias necesarias SIEMPRE en venv**
 
+# Entorno virtual
+venv/
 
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Datos y resultados pesados
+*.fasta.gz
+resultados/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code
+.vscode/
+
+# Carpeta Mega (temporalmente ignorada)
+Mega/
