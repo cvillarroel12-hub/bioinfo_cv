@@ -1,0 +1,163 @@
+Command line: /usr/libexec/spades/rnaspades.py	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_2.fastq	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_2.fastq	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_2.fastq	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_2.fastq	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_2.fastq	-1	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_1.fastq	-2	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_2.fastq	-o	/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq	
+
+System information:
+  SPAdes version: 3.15.5
+  Python version: 3.14.4
+  OS: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43
+
+Output dir: /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq
+Debug mode is turned OFF
+
+Dataset parameters:
+  RNA-seq mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_1.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_1.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_1.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_1.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_1.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_1.fastq']
+      right reads: ['/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_2.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_2.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_2.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_2.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_2.fastq', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_2.fastq']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Assembly parameters:
+  k: automatic selection based on read length
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+Other parameters:
+  Dir for temp files: /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/tmp
+  Threads: 16
+  Memory limit (in Gb): 3
+
+
+======= SPAdes pipeline started. Log can be found here: /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/spades.log
+
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_1.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582646_2.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582647_2.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/GSNO_SRR1582648_2.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582649_2.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582650_2.fastq: max reads length: 51
+/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/wt_SRR1582651_2.fastq: max reads length: 51
+
+Reads length: 51
+
+Upper K value is set to 29.
+
+K values to be used: [29]
+
+===== Before start started. 
+
+
+===== Assembling started. 
+
+
+===== K29 started. 
+
+
+== Running: /usr/libexec/spades/spades-core /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/config.info /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/mda_mode.info /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/rna_mode.info
+
+  0:00:00.000     1M / 22M   INFO    General                 (main.cpp                  :  99)   Loaded config from /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/config.info
+  0:00:00.062     1M / 22M   INFO    General                 (main.cpp                  :  99)   Loaded config from /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/mda_mode.info
+  0:00:00.075     1M / 22M   INFO    General                 (main.cpp                  :  99)   Loaded config from /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/rna_mode.info
+  0:00:00.099     1M / 22M   INFO    General                 (memory_limit.cpp          :  54)   Memory limit set to 3 Gb
+  0:00:00.117     1M / 22M   INFO    General                 (main.cpp                  : 107)   Starting SPAdes, built from N/A, git revision N/A
+  0:00:00.136     1M / 22M   INFO    General                 (main.cpp                  : 108)   Maximum k-mer length: 128
+  0:00:00.153     1M / 22M   INFO    General                 (main.cpp                  : 109)   Assembling dataset (/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/dataset.info) with K=29
+  0:00:00.163     1M / 22M   INFO    General                 (main.cpp                  : 110)   Maximum # of threads to use (adjusted due to OMP capabilities): 16
+  0:00:00.182     1M / 22M   INFO    General                 (pipeline.cpp              : 212)   SPAdes started
+  0:00:00.194     1M / 22M   INFO    General                 (pipeline.cpp              : 225)   Starting from stage: read_conversion
+  0:00:00.207     1M / 22M   INFO    General                 (pipeline.cpp              : 231)   Two-step repeat resolution disabled
+  0:00:00.219     1M / 22M   INFO   GraphCore                (graph_core.hpp            : 672)   Graph created, vertex min_id: 3, edge min_id: 3
+  0:00:00.234     1M / 22M   INFO   GraphCore                (graph_core.hpp            : 673)   Vertex size: 48, edge size: 40
+  0:00:00.256     1M / 22M   INFO    General                 (edge_index.hpp            : 113)   Size of edge index entries: 12/8
+  0:00:00.270     1M / 22M   INFO    General                 (pipeline.cpp              : 242)   Will need read mapping, kmer mapper will be attached
+  0:00:00.278     1M / 22M   INFO   StageManager             (stage.cpp                 : 185)   STAGE == Binary Read Conversion (id: read_conversion)
+  0:00:00.318     1M / 22M   INFO    General                 (read_converter.cpp        :  72)   Converting reads to binary format for library #0 (takes a while)
+  0:00:00.329     1M / 22M   INFO    General                 (read_converter.cpp        :  73)   Converting paired reads
+  0:00:00.547   264M / 264M  INFO    General                 (binary_converter.cpp      :  96)   16384 reads processed
+  0:00:00.810   264M / 264M  INFO    General                 (binary_converter.cpp      :  96)   32768 reads processed
+  0:00:01.711   263M / 263M  INFO    General                 (binary_converter.cpp      : 111)   60000 reads written
+  0:00:01.777   241M / 241M  INFO    General                 (read_converter.cpp        :  86)   Converting single reads
+  0:00:01.840   251M / 251M  INFO    General                 (binary_converter.cpp      : 111)   0 reads written
+  0:00:01.854   241M / 241M  INFO    General                 (read_converter.cpp        :  92)   Converting merged reads
+  0:00:01.893   251M / 251M  INFO    General                 (binary_converter.cpp      : 111)   0 reads written
+  0:00:01.935     1M / 46M   INFO   StageManager             (stage.cpp                 : 185)   STAGE == de Bruijn graph construction (id: construction)
+  0:00:02.190     1M / 46M   INFO    General                 (construction.cpp          : 153)   Max read length 51
+  0:00:02.237     1M / 46M   INFO    General                 (construction.cpp          : 159)   Average read length 50.8935
+  0:00:02.287     1M / 46M   INFO    General                 (stage.cpp                 : 117)   PROCEDURE == k+1-mer counting (id: construction:kpomer_counting)
+  0:00:02.303     1M / 46M   INFO    General                 (kmer_index_builder.hpp    : 243)   Splitting kmer instances into 160 files using 16 threads. This might take a while.
+  0:00:02.344     1M / 46M   INFO    General                 (file_limit.hpp            :  42)   Open file limit set to 10240
+  0:00:02.367     1M / 46M   INFO    General                 (kmer_splitter.hpp         :  93)   Memory available for splitting buffers: 0.0624873 Gb
+  0:00:02.382     1M / 46M   INFO    General                 (kmer_splitter.hpp         : 101)   Using cell size of 52418
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.518 s
+   process: user: 14.596 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.596 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.596 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.597 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+mimalloc: process info:
+   process: user: 14.597 s, system: 0.998 s, faults: 5
+   elapsed:       2.519 s
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+   process: user: 14.597 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.597 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.597 s, system: 0.998 s, faults: 5
+       rss: current: 2954162176, peak: 50241536
+    commit: current: 2954162176, peak: 2954162176
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:       2.519 s
+   process: user: 14.597 s, system: 1.002 s, faults: 5
+       rss: current: 2954162176, peak: 50634752
+    commit: current: 2954162176, peak: 2954162176
+
+
+== Error ==  system call for: "['/usr/libexec/spades/spades-core', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/config.info', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/mda_mode.info', '/mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/K29/configs/rna_mode.info']" finished abnormally, OS return value: -6
+None
+
+In case you have troubles running SPAdes, you can write to spades.support@cab.spbu.ru
+or report an issue on our GitHub repository github.com/ablab/spades
+Please provide us with params.txt and spades.log files from the output directory.
+
+SPAdes log can be found here: /mnt/c/Users/charl/OneDrive/Datos adjuntos/Escritorio/bioinfo/bioinfo_cv/rnaSPAdes/data/ensamblajeRNAseq/spades.log
+
+Thank you for using SPAdes!
