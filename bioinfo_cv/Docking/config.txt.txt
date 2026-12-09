@@ -1,0 +1,14 @@
+receptor = protein.pdbqt
+ligand = ligand.pdbqt
+
+center_x = -1.591
+center_y = -2.96
+center_z = 0.358
+
+size_x = 18
+size_y = 18
+size_z = 18
+
+exhaustiveness = 8
+
+out = docking_out.pdbqt
